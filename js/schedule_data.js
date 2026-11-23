@@ -14766,5 +14766,21 @@ const SCHEDULE_DATA = [
     ],
     "eventType": "regular",
     "isGolden": true
+  },
+  {
+    "no": 924,
+    "year": 2026,
+    "startDate": "11/30 01:00",
+    "endDate": "12/01 17:00",
+    "stage": "シェケナダム",
+    "boss": "タツ",
+    "weapons": [
+      "ボールドマーカー",
+      "ノヴァブラスター",
+      "ジェットスイーパー",
+      "ソイチューバー"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ];
