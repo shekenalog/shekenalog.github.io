@@ -14782,5 +14782,21 @@
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 925,
+    "year": 2026,
+    "startDate": "12/01 17:00",
+    "endDate": "12/03 09:00",
+    "stage": "アラマキ砦",
+    "boss": "ジョー",
+    "weapons": [
+      "クアッドホッパーブラック",
+      "ジムワイパー",
+      "L3リールガン",
+      "スクイックリンα"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ]
