@@ -14798,5 +14798,21 @@
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 926,
+    "year": 2026,
+    "startDate": "12/03 09:00",
+    "endDate": "12/05 01:00",
+    "stage": "トキシラズいぶし工房",
+    "boss": "ヨコヅナ",
+    "weapons": [
+      ".52ガロン",
+      "シャープマーカー",
+      "ボトルガイザー",
+      "14式竹筒銃・甲"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ]
