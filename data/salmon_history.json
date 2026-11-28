@@ -14814,5 +14814,21 @@
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 927,
+    "year": 2026,
+    "startDate": "12/05 01:00",
+    "endDate": "12/06 17:00",
+    "stage": "ムニ・エール海洋発電所",
+    "boss": "タツ",
+    "weapons": [
+      "デンタルワイパーミント",
+      "ヴァリアブルローラー",
+      "スプラスピナー",
+      "フルイドV"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ]
