@@ -14830,5 +14830,21 @@
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 928,
+    "year": 2026,
+    "startDate": "12/06 17:00",
+    "endDate": "12/08 09:00",
+    "stage": "すじこジャンクション跡",
+    "boss": "ジョー",
+    "weapons": [
+      "わかばシューター",
+      "ヒッセン",
+      "プロモデラーMG",
+      "リッター4K"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ]
