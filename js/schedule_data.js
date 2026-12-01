@@ -14846,5 +14846,21 @@ const SCHEDULE_DATA = [
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 929,
+    "year": 2026,
+    "startDate": "12/08 09:00",
+    "endDate": "12/10 01:00",
+    "stage": "どんぴこ闘技場",
+    "boss": "ヨコヅナ",
+    "weapons": [
+      "スパイガジェット",
+      "フィンセント",
+      "S-BLAST92",
+      "トライストリンガー"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ];
