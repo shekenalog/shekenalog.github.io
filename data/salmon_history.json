@@ -14862,5 +14862,21 @@
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 930,
+    "year": 2026,
+    "startDate": "12/10 01:00",
+    "endDate": "12/12 09:00",
+    "stage": "トキシラズいぶし工房",
+    "boss": "タツ",
+    "weapons": [
+      "モップリン",
+      "デュアルスイーパー",
+      "ドライブワイパー",
+      "Rブラスターエリート"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ]
