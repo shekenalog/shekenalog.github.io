@@ -14878,5 +14878,21 @@ const SCHEDULE_DATA = [
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 931,
+    "year": 2026,
+    "startDate": "12/12 09:00",
+    "endDate": "12/14 09:00",
+    "stage": "海女美術大学",
+    "boss": "オカシラ連合",
+    "weapons": [
+      "？",
+      "？",
+      "？",
+      "？"
+    ],
+    "eventType": "bigrun",
+    "isGolden": false
   }
 ];
