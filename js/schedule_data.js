@@ -14894,5 +14894,21 @@ const SCHEDULE_DATA = [
     ],
     "eventType": "bigrun",
     "isGolden": false
+  },
+  {
+    "no": 932,
+    "year": 2026,
+    "startDate": "12/14 09:00",
+    "endDate": "12/16 17:00",
+    "stage": "シェケナダム",
+    "boss": "ジョー",
+    "weapons": [
+      "スプラマニューバー",
+      "スパッタリー",
+      "LACT-450",
+      "スプラチャージャー"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ];
