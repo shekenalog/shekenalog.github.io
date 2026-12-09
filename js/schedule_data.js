@@ -14910,5 +14910,21 @@ const SCHEDULE_DATA = [
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 933,
+    "year": 2026,
+    "startDate": "12/16 17:00",
+    "endDate": "12/18 09:00",
+    "stage": "難破船ドン・ブラコ",
+    "boss": "ヨコヅナ",
+    "weapons": [
+      "クーゲルシュライバー",
+      "クアッドホッパーブラック",
+      "パラシェルター",
+      "ラピッドブラスター"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ];
