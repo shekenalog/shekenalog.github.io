@@ -14926,5 +14926,21 @@ const SCHEDULE_DATA = [
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 934,
+    "year": 2026,
+    "startDate": "12/18 09:00",
+    "endDate": "12/20 01:00",
+    "stage": "すじこジャンクション跡",
+    "boss": "オカシラ連合",
+    "weapons": [
+      "？",
+      "？",
+      "？",
+      "？"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ];
