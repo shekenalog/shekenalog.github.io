@@ -14942,5 +14942,21 @@
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 935,
+    "year": 2026,
+    "startDate": "12/20 01:00",
+    "endDate": "12/21 17:00",
+    "stage": "アラマキ砦",
+    "boss": "ジョー",
+    "weapons": [
+      "オーバーフロッシャー",
+      "ホクサイ",
+      "フルイドV",
+      "？"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ]
