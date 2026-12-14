@@ -14958,5 +14958,21 @@
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 936,
+    "year": 2026,
+    "startDate": "12/21 17:00",
+    "endDate": "12/23 09:00",
+    "stage": "ムニ・エール海洋発電所",
+    "boss": "ヨコヅナ",
+    "weapons": [
+      "N-ZAP85",
+      "スプラスピナー",
+      "24式張替傘・甲",
+      "トライストリンガー"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ]
