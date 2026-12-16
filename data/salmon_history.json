@@ -14974,5 +14974,21 @@
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 937,
+    "year": 2026,
+    "startDate": "12/23 09:00",
+    "endDate": "12/25 01:00",
+    "stage": "どんぴこ闘技場",
+    "boss": "タツ",
+    "weapons": [
+      "L3リールガン",
+      "デュアルスイーパー",
+      "キャンピングシェルター",
+      "スクイックリンα"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ]
