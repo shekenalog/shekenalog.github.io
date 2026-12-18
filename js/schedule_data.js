@@ -14990,5 +14990,21 @@ const SCHEDULE_DATA = [
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 938,
+    "year": 2026,
+    "startDate": "12/25 01:00",
+    "endDate": "12/26 17:00",
+    "stage": "トキシラズいぶし工房",
+    "boss": "ジョー",
+    "weapons": [
+      "スパイガジェット",
+      "スパッタリー",
+      "ロングブラスター",
+      "ソイチューバー"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ];
