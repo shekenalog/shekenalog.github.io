@@ -15006,5 +15006,21 @@
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 939,
+    "year": 2026,
+    "startDate": "12/26 17:00",
+    "endDate": "12/28 09:00",
+    "stage": "すじこジャンクション跡",
+    "boss": "ヨコヅナ",
+    "weapons": [
+      "ノヴァブラスター",
+      "H3リールガン",
+      "ボトルガイザー",
+      "14式竹筒銃・甲"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ]
