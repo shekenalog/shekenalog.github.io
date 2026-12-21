@@ -15022,5 +15022,21 @@
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 940,
+    "year": 2026,
+    "startDate": "12/28 09:00",
+    "endDate": "12/30 01:00",
+    "stage": "難破船ドン・ブラコ",
+    "boss": "タツ",
+    "weapons": [
+      "ワイドローラー",
+      "パラシェルター",
+      "デンタルワイパーミント",
+      ".96ガロン"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ]
