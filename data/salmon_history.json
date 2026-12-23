@@ -15038,5 +15038,21 @@
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 941,
+    "year": 2026,
+    "startDate": "12/30 01:00",
+    "endDate": "12/31 17:00",
+    "stage": "シェケナダム",
+    "boss": "ジョー",
+    "weapons": [
+      "クーゲルシュライバー",
+      "プロモデラーMG",
+      "S-BLAST92",
+      "フルイドV"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ]
