@@ -15054,5 +15054,21 @@ const SCHEDULE_DATA = [
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 942,
+    "year": 2026,
+    "startDate": "12/31 17:00",
+    "endDate": "01/02 09:00",
+    "stage": "アラマキ砦",
+    "boss": "ヨコヅナ",
+    "weapons": [
+      "オーバーフロッシャー",
+      "シャープマーカー",
+      "イグザミナー",
+      "R-PEN/5H"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ];
