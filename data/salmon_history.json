@@ -15070,5 +15070,21 @@
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 943,
+    "year": 2027,
+    "startDate": "01/02 09:00",
+    "endDate": "01/04 01:00",
+    "stage": "トキシラズいぶし工房",
+    "boss": "オカシラ連合",
+    "weapons": [
+      "？",
+      "？",
+      "？",
+      "？"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ]
