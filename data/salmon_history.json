@@ -15086,5 +15086,21 @@
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 944,
+    "year": 2027,
+    "startDate": "01/04 01:00",
+    "endDate": "01/05 17:00",
+    "stage": "どんぴこ闘技場",
+    "boss": "ジョー",
+    "weapons": [
+      "フィンセント",
+      "デュアルスイーパー",
+      "わかばシューター",
+      "バレルスピナー"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ]
