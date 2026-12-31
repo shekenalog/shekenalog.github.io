@@ -15118,5 +15118,21 @@
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 946,
+    "year": 2027,
+    "startDate": "01/07 09:00",
+    "endDate": "01/09 01:00",
+    "stage": "すじこジャンクション跡",
+    "boss": "タツ",
+    "weapons": [
+      "H3リールガン",
+      "パラシェルター",
+      "ヴァリアブルローラー",
+      "ハイドラント"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ]
