@@ -15134,5 +15134,21 @@
     ],
     "eventType": "regular",
     "isGolden": false
+  },
+  {
+    "no": 947,
+    "year": 2027,
+    "startDate": "01/09 01:00",
+    "endDate": "01/10 17:00",
+    "stage": "難破船ドン・ブラコ",
+    "boss": "ジョー",
+    "weapons": [
+      "モップリン",
+      ".52ガロン",
+      "ボトルガイザー",
+      "ジェットスイーパー"
+    ],
+    "eventType": "regular",
+    "isGolden": false
   }
 ]
